@@ -1,9 +1,22 @@
 # Python Basics
 
 
+Preferred technique is to install Python install manager
+
 Latest version - Python 3 (Dec 2026)
 
+Get list of all Python version installed
+py list --online
+Installs specific Python version
+py install <versionnumber> 
+
+Number of version you installed
+py list 
+
+py uninstall <versionnumber>
+
 Download Python from here [Python](https://www.python.org/downloads/)
+Install Code Runner extension in VS Code to run Python code
 
 Python file extension
 `.py`
@@ -20,6 +33,9 @@ print("Hello Girish", end=" ")
 print("Copenhagen")
 
 ```
+
+> Accept Input
+` str = input("Request Input: ")`
 
 > Python Comment <br>
 `# This is Python comment`
