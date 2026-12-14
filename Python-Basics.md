@@ -3,6 +3,8 @@
 
 Latest version - Python 3 (Dec 2026)
 
+Download Python from here [Python](https://www.python.org/downloads/)
+
 Python file extension
 `.py`
 
@@ -21,6 +23,15 @@ print("Copenhagen")
 
 > Python Comment <br>
 `# This is Python comment`
+
+> Python Multiline String Comment <br>
+```
+"""
+Multi line comments
+goes here on and on
+next line too
+"""
+``` 
 
 > Run Python code <br>
 `python` 
