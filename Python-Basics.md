@@ -72,3 +72,46 @@ if 1<2:
 
 ### Data Types
 ---
+
+- Text str
+- Number int
+- Float float
+- Boolean
+- Tuple ( )
+- List  [ ]
+- Set { } unique
+- Dictionary { 'Bom': 1, 'Mary':2 }
+
+### Type casting
+---
+
+x = '10'
+print(7 + int(x))
+
+### F-string
+---
+
+print(f'Number: {x} ')
+
+
+### Functions
+```
+def(add(a:int, b:int) -> int:
+  return a+b
+
+  print(add(a:1, b:2))
+```
+
+```
+def greet(name: str, greeting: str = 'Hello') -> None:
+  print(f'{greeting} ,{name}')
+
+
+greet(name: 'Girish', greeting: 'Hola')
+greet('Girish)
+```
+
+```
+def func() -> None:
+  print('Hey')
+```
