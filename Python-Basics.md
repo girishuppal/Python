@@ -1,5 +1,11 @@
 # Python Basics
 
+❓Dunder methods
+
+__init__
+__str__
+__add__
+
 
 Preferred technique is to install Python install manager
 
@@ -81,6 +87,22 @@ if 1<2:
 - List  [ ]
 - Set { } unique
 - Dictionary { 'Bom': 1, 'Mary':2 }
+
+
+number: int =5
+decimal: float = 1.6
+text: str = 'Hey Girish'
+isActive: bool = True
+
+names: list = ['Bob',Tom','Chloe']
+coordinates: tuple = (34.5, 45.6)
+unique: set = {3,6,8,9}
+data: dict = { 'name': 'Girish', 'age': 34 }
+
+from datetime import datetime
+
+print(datetime.now())
+
 
 ### Type casting
 ---
