@@ -1,5 +1,7 @@
 # Python 
 
+Virtual environment is basically a separate isolated folder for each project that holds its own packages
+Built in tool in Python venv
 
 __pycache__ folder
 Stores cached bytecode in .pyc extension for imported modules
