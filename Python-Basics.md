@@ -1,4 +1,21 @@
-# Python Basics
+# Python 
+
+### Introduction
+
+Python language is interpreted
+
+
+### Libraries
+Python has a set of standard libraries
+- pathlib `files`
+- os `folders`
+- json
+- urllib.request `http request`
+- datetime `dates`
+- math
+- re `regular expression`
+- sqllite3 `databases`
+
 
 ❓Dunder methods
 
@@ -11,10 +28,6 @@ Preferred technique is to install Python install manager
 
 Latest version - Python 3 (Dec 2026)
 
-Get list of all Python version installed
-py list --online
-Installs specific Python version
-py install <versionnumber> 
 
 Number of version you installed
 py list 
