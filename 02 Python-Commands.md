@@ -1,6 +1,9 @@
 # Python Commands
 
 
+`pyenv install 3.14`
+Install Python Version manager
+
 `pip install <package-name>`
 `pip install requests` <br>
 Installs python packages
