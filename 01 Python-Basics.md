@@ -1,9 +1,21 @@
 # Python 
 
+
+__pycache__ folder
+Stores cached bytecode in .pyc extension for imported modules
+
+PIP is a package manager for Python
+
+PyPy
+Runs faster for certain workloads
+
+CPython
+Default most common implementation
+
 ### Introduction
 
-Python language is interpreted
-
+- Python language is interpreted
+- Python virtual machine inside the interpreter executes your Python code
 
 ### Libraries
 Python has a set of standard libraries
