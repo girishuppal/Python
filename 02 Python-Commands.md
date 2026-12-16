@@ -1,5 +1,10 @@
 # Python Commands
 
+
+`pip install <package-name>`
+`pip install requests` <br>
+Installs python packages
+
 `py list --online` <br>
 Get list of all Python version installed
 
